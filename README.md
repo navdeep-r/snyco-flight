@@ -1,4 +1,48 @@
-# Synco Flight Automation Backend
+# Snyco Flight Automation 
+# Frontend
+
+Frontend application for flight search, polling visualization, flight comparison, and booking workflow management.
+
+## Run
+
+1. Navigate to the frontend directory:
+
+   ```bash
+   cd frontend
+   ```
+
+2. Install dependencies:
+
+   ```bash
+   npm install
+   ```
+
+3. Configure environment variables:
+
+   ```env
+   VITE_API_BASE_URL=http://localhost:4000/provider
+   ```
+
+4. Start in development:
+
+   ```bash
+   npm run dev
+   ```
+
+5. Open:
+
+   ```
+   http://localhost:5173
+   ```
+
+## Build
+
+```bash
+npm run build
+```
+
+
+# Backend
 
 Backend-only service for flight search, ranking, booking handoff, manual booking capture, and Google Calendar sync.
 
